@@ -20,13 +20,14 @@ Use synthetic values for credentials in reproductions. Do not attach your
 `.env`, database or full logs; include only the relevant excerpt after checking
 it for credentials and private content. There is no diagnostic-upload service.
 
-You will get a reply in the same advisory thread. Fixes are released on PyPI
-and described in the advisory once users can upgrade.
+You will get a reply in the same advisory thread. This repository is retired,
+so no fixes are released for it.
 
 ## Supported versions
 
 No release receives security fixes. This repository is retired and no longer
-developed. Agent Backbone now comes with Agent Interface. To install it, go to https://agentinterface.dev.
+developed. Agent Backbone now comes with Agent Interface. To install it, go to
+https://agentinterface.dev.
 
 ## Reporting scope
 

@@ -3,6 +3,13 @@
 This repository is retired and no longer developed. Agent Backbone now comes
 with Agent Interface. To install it, go to https://agentinterface.dev.
 
+## Requirements
+
+- macOS or Linux, Python 3.11+, `tmux`
+- At least one agent CLI on your `PATH`: `claude`, `codex`, `gemini`,
+  `agy` (runtime `antigravity`), `opencode`, `deepcode`, `aider`. Sign in through that CLI before starting it
+  here. See [runtime capabilities](runtime-capabilities.md) for what works on each.
+
 ## State hooks — nothing to install
 
 With hooks, the runtime tells the backbone the moment the agent becomes
