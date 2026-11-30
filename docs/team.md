@@ -94,7 +94,7 @@ access, approve an operation or weaken runtime confinement. Read the
 
 ## Try a README collaboration
 
-After [setup](getting-started.md), keep `app` responsible for its repository and
+After [installing Agent Backbone](https://agentinterface.dev), keep `app` responsible for its repository and
 ask a second agent for README expertise. A specialist can use an ordinary directory
 outside that repository; it does not need its own GitHub repository. Choose an
 installed CLI, which can differ from the project agent's:

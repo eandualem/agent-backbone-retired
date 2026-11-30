@@ -696,9 +696,8 @@ See [Shared policy](configuration.md#shared-policy-and-environment-facts).
 The backbone explains its own capabilities to agents: no argument lists
 the topics (`setup`, `agents`, `messaging`, `swarms`, `github`, …), a
 topic name prints the full playbook. Also served at
-`GET /api/help[/{topic}]`. `setup` is the one written for an agent that
-is installing the backbone for a person: install, run, first agent,
-GitHub, Telegram, and exactly where a human is needed.
+`GET /api/help[/{topic}]`. `setup` now only says that this repository is
+retired and points to https://agentinterface.dev for installation.
 Every backbone-started Claude agent carries a short injected brief (see
 `agents.inject_brief`) that points here, so the injected text stays
 small while the capability surface can grow. Add or override topics by
