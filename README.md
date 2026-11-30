@@ -1,22 +1,10 @@
-<div align="center">
+# Agent Backbone (retired)
 
-# Agent Backbone
+This repository is retired and no longer developed.
 
-<img src="docs/media/banner.png" alt="agent-backbone: your terminal agents, working as a team" width="720">
+Agent Backbone now comes with Agent Interface. To install it, go to https://agentinterface.dev.
 
-**Agents across different AI CLIs and projects, working as one personal team.**<br>
-Communication, coordination and continuity for Claude Code, Codex and OpenCode.<br>
-Develop specialists whose experience carries into your next project.
-
-[![PyPI](https://img.shields.io/pypi/v/agent-backbone)](https://pypi.org/project/agent-backbone/)
-[![Python](https://img.shields.io/pypi/pyversions/agent-backbone)](https://pypi.org/project/agent-backbone/)
-[![CI](https://github.com/eandualem/agent-backbone/actions/workflows/ci.yml/badge.svg)](https://github.com/eandualem/agent-backbone/actions/workflows/ci.yml)
-[![Downloads](https://img.shields.io/pypi/dm/agent-backbone)](https://pypistats.org/packages/agent-backbone)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-
-[Website](https://agentinterface.dev/agent-backbone/) · [Watch](#watch) · [Quick start](#quick-start) · [Why Backbone](#why-backbone) · [Docs](docs/INDEX.md) · [Security](docs/security.md)
-
-</div>
+The code here is kept as it was, for reference only.
 
 ## Watch
 
@@ -115,66 +103,6 @@ alone does not make it more capable. [Try that collaboration](docs/team.md#try-a
 team, activity, usage, skills and policy views. Its **Reports & updates** view brings together progress reports, saved
 answers and Documents. Rich HTML Documents currently render on macOS.
 Connect it to a running Backbone.
-
-## Quick start
-
-**Let your agent do it.** Open the coding agent you already use and say:
-
-```text
-Install agent-backbone with uv tool install agent-backbone,
-then run backbone help setup and follow it.
-```
-
-The setup playbook is written for agents: each step ends with a check and
-says when it needs you, for your accounts and secrets. If your agent's CLI
-refuses a step on its own (Claude Code's auto mode can refuse
-`backbone init`), switch it to asking before each step (Shift+Tab in
-Claude Code) and approve them.
-
-**Or by hand.** You need macOS or Linux, Python 3.11+, tmux,
-[uv](https://docs.astral.sh/uv/) (or pipx), and an agent CLI installed and
-signed in.
-
-```bash
-uv tool install agent-backbone
-backbone init
-backbone service install           # start now and at login
-backbone doctor                    # check dependencies and API access
-```
-
-For a **new installation**, read `backbone docs team` and select its starter
-practices before launching agents:
-
-```bash
-backbone templates use starter-collaboration starter-swarms starter-continuity \
-  starter-learning starter-artifacts starter-authority
-```
-
-On an existing installation, first inspect assignments with `backbone templates use`.
-Selection replaces the global list, so keep existing choices or use a tag.
-You can customize or remove any starter.
-
-Then, from a repository you want an agent to work in:
-
-```bash
-cd ~/code/app
-backbone agent start --runtime claude   # or --runtime codex, --runtime opencode
-backbone tell app "Summarise what this repository does in three sentences."
-backbone agent attach app               # read its reply; Ctrl-b d detaches
-```
-
-The folder supplies the agent name. If startup reports a prompt or a timeout,
-`backbone agent inspect app` shows what needs attention. `tell` reports
-whether the message was delivered or queued; delivery does not mean the agent
-has finished answering. A queued message waits until the agent is ready, up
-to 30 minutes by default, so do not resend a message the queue accepted. If
-`backbone` is not on your PATH, run `uv tool update-shell` and open a new
-terminal. In a container without a login service, use `backbone up --detach`.
-`ab` is a short alias; on macOS, use `backbone` if Apache Bench shadows it.
-
-[Getting started](docs/getting-started.md) walks through a second agent,
-GitHub and Telegram. [Develop your team](docs/team.md) follows a specialist's
-experience into another project. [Quick usage](USAGE.md) is the everyday command guide.
 
 ## Built to be relied on
 
