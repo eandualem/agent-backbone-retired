@@ -17,9 +17,9 @@ a public endpoint. Terminal delivery still waits for agent readiness.)
 
 ## 0. Prerequisites
 
-- The CLI installed (GitHub App authentication is included):
-  `uv tool install agent-backbone`; `backbone doctor` checks its dependencies.
-- The backbone initialised and running: `backbone init && backbone up --detach`.
+- A running Agent Backbone. This repository is retired and no longer
+  developed. Agent Backbone now comes with Agent Interface. To install it, go
+  to https://agentinterface.dev.
 - `backbone doctor` reports the API up on `127.0.0.1:7120`.
 - The tunnel commands below use Homebrew on macOS. On Linux, install the
   tunnel client with its provider’s Linux instructions.

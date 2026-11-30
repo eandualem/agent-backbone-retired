@@ -11,7 +11,7 @@ class TestHelpRoutes:
 
         resp = await api_client.get("/api/help/setup", headers=auth_headers)
         assert resp.status_code == 200
-        assert "backbone init" in resp.json()["content"]
+        assert "agentinterface.dev" in resp.json()["content"]
 
     async def test_unknown_topic_lists_the_known_ones(self, api_client, auth_headers):
         resp = await api_client.get("/api/help/nope", headers=auth_headers)

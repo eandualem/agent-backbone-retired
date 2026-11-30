@@ -14,10 +14,10 @@ class TestTopics:
         assert {"setup", "swarms", "messaging", "agents", "github", "reports"} <= names
         assert all(t["summary"] for t in topics)
 
-    def test_setup_topic_walks_install_to_first_agent(self):
+    def test_setup_topic_points_to_agent_interface(self):
         content = get_topic("setup")
-        for step in ("uv tool install", "backbone init", "agent start", "backbone tell"):
-            assert step in content
+        assert "retired" in content and "https://agentinterface.dev" in content
+        assert "uv tool install" not in content
 
     def test_agents_topic_names_every_runtime_whose_transcript_is_read(self):
         from agent_backbone.services.runtimes import RUNTIMES

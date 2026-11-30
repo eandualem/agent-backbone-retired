@@ -1,14 +1,13 @@
 # Documentation index
 
-New here? Start with [Getting started](getting-started.md) to install and send
-a first task. [Quick usage](../USAGE.md) covers everyday commands. Each page is also
-available as `backbone docs PAGE` after installation (for example,
-`backbone docs getting-started`). Installed help describes your installed version; GitHub pages describe the
-branch or tag you are viewing. Relative links keep you on that same revision.
+This repository is retired and no longer developed. Agent Backbone now comes
+with Agent Interface. To install it, go to https://agentinterface.dev.
+
+The pages below describe the code in this repository, for reference.
 
 ## 1. Get started
 
-1. [Getting started](getting-started.md) — install, start agents and send a message.
+1. [Getting started](getting-started.md) — state hooks, Codex permissions and where files live.
 2. [Develop your team](team.md) — editable starting practices and expertise shared across projects.
 3. [Concepts](concepts.md) — names, runtimes, states and delivery conditions.
 4. [CLI reference](cli.md) — start, resume, attach, rename and configure agents.

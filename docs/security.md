@@ -418,9 +418,8 @@ file it publishes to PyPI. The attestation ties the file's SHA-256 digest to
 this repository, the release workflow and the commit it was built from. It
 shows where the file came from; it does not show the code is safe.
 
-Download the file you are about to install, check it against the commit its
-release tag points to, then install that same file. Set `version` to the
-release you want; each step runs only if the one before it succeeded:
+Download the file and check it against the commit its release tag points to.
+Set `version` to the release you want; each step runs only if the one before it succeeded:
 
 ```bash
 version=VERSION
@@ -429,8 +428,7 @@ commit=$(gh api "repos/eandualem/agent-backbone/commits/v$version" --jq .sha) &&
 gh attestation verify "backbone-download/agent_backbone-$version-py3-none-any.whl" \
   --repo eandualem/agent-backbone \
   --signer-workflow eandualem/agent-backbone/.github/workflows/release.yml \
-  --source-digest "${commit:?release commit not found}" &&
-uv tool install "./backbone-download/agent_backbone-$version-py3-none-any.whl"
+  --source-digest "${commit:?release commit not found}"
 ```
 
 Checking the commit matters: it rejects a file the same workflow built for any

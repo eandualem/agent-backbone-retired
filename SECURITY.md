@@ -25,9 +25,8 @@ and described in the advisory once users can upgrade.
 
 ## Supported versions
 
-Only the latest release on [PyPI](https://pypi.org/project/agent-backbone/)
-receives security fixes. Upgrade with `backbone upgrade` or
-`uv tool upgrade agent-backbone`.
+No release receives security fixes. This repository is retired and no longer
+developed. Agent Backbone now comes with Agent Interface. To install it, go to https://agentinterface.dev.
 
 ## Reporting scope
 

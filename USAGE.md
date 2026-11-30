@@ -3,36 +3,8 @@
 **Open this guide in your terminal: `backbone help usage`** (`ab help usage` works too).
 `backbone docs usage` opens the same page. Use `backbone --help` for all commands.
 
-Prefer an agent to handle setup? Point it to [README.md](README.md) and ask it
-to follow `backbone help setup`. For prerequisites and a first task, use
-[Getting started](docs/getting-started.md).
-
-## Install and start Backbone
-
-```bash
-uv tool install agent-backbone
-backbone init
-backbone service install          # start now and at login
-backbone status
-```
-
-Without a login service (for example, in a container), use `backbone up --detach`.
-Run `backbone doctor` if setup needs attention.
-
-The six starter policies cover collaboration, swarms, continuity, expertise,
-artifacts and authority.
-For a **new installation**, read `backbone docs team` and select them before
-starting agents:
-
-```bash
-backbone templates use starter-collaboration starter-swarms starter-continuity \
-  starter-learning starter-artifacts starter-authority
-```
-
-On an existing installation, inspect assignments with `backbone templates use`
-first: selecting policies replaces the global list. Preserve the choices you
-still want. The team guide explains customization and a specialist collaboration
-across projects.
+This repository is retired and no longer developed. Agent Backbone now comes
+with Agent Interface. To install it, go to https://agentinterface.dev.
 
 ## Work with an agent
 
